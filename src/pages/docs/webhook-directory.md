@@ -49,6 +49,7 @@ New webhooks are created and improved every day. Please [contribute](/docs/how-t
   {% webhook-entry provider="PagerDuty" hash="sha256" encode="hex" rotation="✅" versioning="✅" timestamp="❌" link="https://developer.pagerduty.com/docs/ZG9jOjExMDI5NTkz-verifying-signatures" /%}
   {% webhook-entry provider="Pinwheel" hash="sha256" encode="hex" rotation="❌" versioning="✅" timestamp="✅" link="https://docs.pinwheelapi.com/docs/webhook-signature-verification" /%}
   {% webhook-entry provider="Pusher" hash="sha1" encode="hex" rotation="❌" versioning="❌" timestamp="❌" link="https://pusher.com/docs/beams/concepts/webhooks/" /%}
+  {% webhook-entry provider="Sent" hash="sha256" encode="base64" rotation="✅" versioning="✅" timestamp="✅" link="https://docs.sent.dm/start/webhooks/signature-verification" /%}
   {% webhook-entry provider="Sentry" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="✅" link="https://docs.sentry.io/product/integrations/integration-platform/webhooks/#sentry-hook-signature" /%}
   {% webhook-entry provider="Shopify" hash="sha256" encode="base64" rotation="❌" versioning="❌" timestamp="❌" link="https://shopify.dev/apps/webhooks/configuration/https#step-5-verify-the-webhook" /%}
   {% webhook-entry provider="Signal Sciences" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="❌" link="https://docs.fastly.com/signalsciences/integrations/generic-webhooks/" /%}
