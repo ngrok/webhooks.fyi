@@ -47,6 +47,7 @@ New webhooks are created and improved every day. Please [contribute](/docs/how-t
   {% webhook-entry provider="MongoDB" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="❌" link="https://www.mongodb.com/docs/realm/endpoints/#payload-signature-verification" /%}
   {% webhook-entry provider="Mux" hash="sha256" encode="hex" rotation="❌" versioning="✅" timestamp="✅" link="https://docs.mux.com/guides/video/verify-webhook-signatures" /%}
   {% webhook-entry provider="PagerDuty" hash="sha256" encode="hex" rotation="✅" versioning="✅" timestamp="❌" link="https://developer.pagerduty.com/docs/ZG9jOjExMDI5NTkz-verifying-signatures" /%}
+  {% webhook-entry provider="Paymos" hash="sha256" encode="hex" rotation="✅" versioning="❌" timestamp="✅" link="https://paymos.io/docs/webhooks" /%}
   {% webhook-entry provider="Pinwheel" hash="sha256" encode="hex" rotation="❌" versioning="✅" timestamp="✅" link="https://docs.pinwheelapi.com/docs/webhook-signature-verification" /%}
   {% webhook-entry provider="Pusher" hash="sha1" encode="hex" rotation="❌" versioning="❌" timestamp="❌" link="https://pusher.com/docs/beams/concepts/webhooks/" /%}
   {% webhook-entry provider="Sentry" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="✅" link="https://docs.sentry.io/product/integrations/integration-platform/webhooks/#sentry-hook-signature" /%}
